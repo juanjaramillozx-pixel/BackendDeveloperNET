@@ -1,0 +1,6 @@
+@BackendDeveloperNET_HostAddress = http://localhost:5023
+
+GET {{BackendDeveloperNET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
